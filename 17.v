@@ -34,7 +34,7 @@ module seven_segment_tb;
     reg [3:0] tb_hex_in;
     wire [6:0] tb_seg_out;
     integer i;
-\
+
     seven_segment uut (
         .hex_in(tb_hex_in),
         .seg_out(tb_seg_out)
